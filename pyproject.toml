@@ -24,6 +24,8 @@ packages = ["src/dronerl"]
 
 [dependency-groups]
 dev = [
+    "jupyter>=1.1.1",
+    "nbconvert>=7.17.1",
     "pytest>=7.4",
     "pytest-cov>=4.1",
     "ruff>=0.3",
@@ -42,7 +44,7 @@ fail_under = 85
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 exclude = ["notebooks/"]
 
 [tool.ruff.lint]

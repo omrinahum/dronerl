@@ -3,6 +3,12 @@
 An educational Reinforcement Learning game built with Python and Pygame.
 Watch a drone learn to deliver packages across a smart city grid using Tabular Q-Learning.
 
+## Screenshots
+
+| Initial state (paused) | Heatmap overlay (ep 500) | Policy arrows overlay |
+|---|---|---|
+| ![Initial](assets/screenshot_initial.png) | ![Heatmap](assets/screenshot_heatmap.png) | ![Arrows](assets/screenshot_arrows.png) |
+
 ## What You'll Learn
 
 - **Q-Learning & Bellman Equation** — how values propagate backwards through a grid
@@ -244,6 +250,8 @@ Set `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy` if no display is available (al
 
 ---
 
+## Contributing
+
 ### Code conventions
 
 | Rule | Tool |
@@ -255,6 +263,15 @@ Set `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy` if no display is available (al
 
 ---
 
-## Author
+## License & Credits
 
-DroneRL — BIU Deep Reinforcement Learning Course
+DroneRL — BIU Deep Reinforcement Learning Course. Released under the **MIT License**.
+
+### Third-party libraries
+
+| Library | Version | License | Usage |
+|---|---|---|---|
+| [pygame](https://www.pygame.org) | ≥2.5 | LGPL 2.1 | Game window, rendering, events |
+| [numpy](https://numpy.org) | ≥1.26 | BSD 3-Clause | Q-table storage and operations |
+| [pyyaml](https://pyyaml.org) | ≥6.0 | MIT | YAML config file parsing |
+| [matplotlib](https://matplotlib.org) | ≥3.8 | PSF/BSD | Results graphs in notebook |
